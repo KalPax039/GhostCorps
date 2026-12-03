@@ -35,3 +35,142 @@
     --gc-highlight: var(--gc-accent-purple);
     --gc-insignia: var(--gc-gold);
 }
+
+/* =====================================
+   GHOSTCORPS WEBSITE LAYOUT
+   Version 0.1
+   ===================================== */
+
+/* Global Settings */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--gc-background);
+    color: var(--gc-text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Headquarters Header */
+
+header {
+    background-color: var(--gc-panel);
+    text-align: center;
+    padding: 40px 20px;
+    border-bottom: 3px solid var(--gc-gold);
+}
+
+header h1 {
+    color: var(--gc-gold);
+    font-size: clamp(2rem, 5vw, 3rem);
+    letter-spacing: 4px;
+    margin: 0;
+}
+
+header p {
+    color: var(--gc-soft-silver);
+    letter-spacing: 2px;
+    margin: 10px 0 0;
+}
+
+/* Main Navigation */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background-color: var(--gc-gunmetal);
+    padding: 15px;
+    border-bottom: 2px solid var(--gc-deep-purple);
+}
+
+nav a {
+    color: var(--gc-white);
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: var(--gc-twitch-purple);
+    color: var(--gc-white);
+}
+
+a:focus-visible {
+    outline: 3px solid var(--gc-gold);
+    outline-offset: 4px;
+}
+
+/* Main Content */
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+section {
+    background-color: var(--gc-panel);
+    border: 1px solid var(--gc-border);
+    border-radius: 8px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+section h2 {
+    color: var(--gc-accent-purple);
+    margin-top: 0;
+}
+
+/* Development Status */
+
+.development-status {
+    border-color: var(--gc-gold);
+}
+
+.development-status h2 {
+    color: var(--gc-gold);
+}
+
+/* Footer */
+
+footer {
+    background-color: var(--gc-panel);
+    border-top: 2px solid var(--gc-deep-purple);
+    text-align: center;
+    color: var(--gc-soft-silver);
+    padding: 20px;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* Mobile Devices */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+}
