@@ -1,0 +1,37 @@
+/* =====================================
+   GHOSTCORPS HEADQUARTERS
+   Official GC/KP Brand Palette
+   Version 1.0
+   ===================================== */
+
+:root {
+
+    /* Core Palette */
+
+    --gc-white: #F5F7FA;
+    --gc-black: #0B0D12;
+    --gc-gunmetal: #2A313D;
+    --gc-deep-purple: #6F3CC3;
+    --gc-accent-purple: #A970FF;
+    --gc-gold: #D4A94D;
+
+    /* Twitch Accent */
+
+    --gc-twitch-purple: #5C16C5;
+
+    /* Support Colors */
+
+    --gc-dark-steel: #1A1F29;
+    --gc-soft-silver: #B8C0CC;
+    --gc-warning-yellow: #E0B84F;
+    --gc-glow-purple: #C08BFF;
+
+    /* Website Defaults */
+
+    --gc-background: var(--gc-black);
+    --gc-panel: var(--gc-dark-steel);
+    --gc-text: var(--gc-white);
+    --gc-border: var(--gc-deep-purple);
+    --gc-highlight: var(--gc-accent-purple);
+    --gc-insignia: var(--gc-gold);
+}
