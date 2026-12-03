@@ -174,3 +174,29 @@ footer p {
         gap: 5px;
     }
 }
+
+/* =====================================
+   GHOSTCORPS HQ BANNER
+   Version 1.0
+   ===================================== */
+
+header {
+    padding: 0 0 15px;
+}
+
+.site-title {
+    margin: 0;
+    padding: 0;
+}
+
+.hq-banner {
+    display: block;
+    width: 100%;
+    max-width: 2172px;
+    height: auto;
+    margin: 0 auto;
+}
+
+header p {
+    padding: 0 15px;
+}
