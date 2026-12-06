@@ -25,6 +25,9 @@
 
 // Master navigation list
 
+
+// Master navigation list
+
 const pages = [
     { name: "Home", path: "index.html" },
     { name: "About", path: "pages/about.html" },
@@ -32,8 +35,10 @@ const pages = [
     { name: "Gaming", path: "pages/gaming.html" },
     { name: "Engineering", path: "pages/engineering.html" },
     { name: "R&D", path: "pages/research.html" },
-    { name: "Community", path: "pages/community.html" }
+    { name: "Community", path: "pages/community.html" },
+    { name: "Support", path: "pages/support.html" }
 ];
+
 
     // Locate the navigation container
 
