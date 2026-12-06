@@ -17,12 +17,12 @@
     // Master navigation list
 
     const pages = [
-        { name: "Home", path: "index.html" },
-        { name: "About", path: "pages/about.html" },
-        { name: "Command", path: "pages/command.html" },
-        { name: "Gaming", path: "pages/gaming.html" }
-    ];
-
+    { name: "Home", path: "index.html" },
+    { name: "About", path: "pages/about.html" },
+    { name: "Command", path: "pages/command.html" },
+    { name: "Gaming", path: "pages/gaming.html" },
+    { name: "Engineering", path: "pages/engineering.html" }
+];
     // Locate the navigation container
 
     const navigation = document.querySelector(
